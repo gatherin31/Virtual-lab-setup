@@ -77,9 +77,3 @@ After studying this topic, I understood:
 - The educational use of Metasploitable 2 and 3.
 - The importance of controlled and isolated environments.
 
-## 10. Conclusion
-
-Setting up a virtual lab is an important step in learning ethical hacking. Kali Linux, VirtualBox, and intentionally vulnerable virtual machines provide a controlled environment for understanding cybersecurity concepts and developing practical skills.
-
-## Reference
-Video: Build the Ultimate Ethical Hacking Lab in 30 Minutes.
